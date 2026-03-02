@@ -1,0 +1,76 @@
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  height: 100vh !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  font-family: Arial, sans-serif !important; /* Modern font style */
+  background: linear-gradient(135deg, #0ea2bd, #00549e) !important; /* Updated gradient background */
+  background-size: 400% 400% !important; /* Ensures the gradient expands */
+  animation: bodyBackgroundAnimation 10s ease infinite !important; /* Background animation */
+}
+
+@keyframes bodyBackgroundAnimation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.wpwl-container {
+  width: 500px !important; /* Set fixed width */
+  padding: 20px !important; /* Add padding */
+  background: #ffffff !important; /* White background */
+  border-radius: 10px !important; /* Rounded corners */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important; /* Soft shadow */
+  animation: containerBackgroundAnimation 10s infinite alternate !important; /* Background animation for the container */
+}
+
+@keyframes containerBackgroundAnimation {
+  0% {
+    background: #ffffff !important; /* Start with white */
+  }
+  50% {
+    background: #f0f0f0 !important; /* Light gray */
+  }
+  100% {
+    background: #ffffff !important; /* End with white */
+  }
+}
+
+.wpwl-group {
+  margin-bottom: 15px !important; /* Spacing between groups */
+}
+
+.wpwl-label {
+  font-size: 14px !important;
+  font-weight: 600 !important; /* Bold labels */
+  margin-bottom: 5px !important;
+}
+
+.wpwl-button {
+  width: 100% !important; /* Full width button */
+  padding: 10px !important;
+  background: #000 !important; /* Primary color */
+  color: #ffffff !important; /* White text */
+  font-size: 16px !important;
+  border: none !important;
+  border-radius: 5px !important;
+  cursor: pointer !important;
+  transition: 0.3s !important;
+}
+
+.wpwl-button:hover {
+  background: #004080 !important; /* Darker shade on hover */
+}
+
+.wpwl-wrapper-submit {
+  margin-top: 10px !important;
+}
